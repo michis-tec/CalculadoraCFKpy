@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "CalculadoraCFKpy", "CalculadoraCFKpy\CalculadoraCFKpy.pyproj", "{306F54A3-0C65-4D54-9686-D6705A5FFE3A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{306F54A3-0C65-4D54-9686-D6705A5FFE3A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{306F54A3-0C65-4D54-9686-D6705A5FFE3A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {76FC35C9-830E-4B64-8C9B-5D0933FA6576}
+	EndGlobalSection
+EndGlobal
